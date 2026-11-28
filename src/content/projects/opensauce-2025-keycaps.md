@@ -1,6 +1,6 @@
 ---
 title: OpenSauce 2025 Keycaps
-summary: A hundred 6061 aluminum keycaps — milled, anodized brown and laser-marked white — made to give away at OpenSauce 2025.
+summary: A hundred 6061 aluminum keycaps manufactured to give away at OpenSauce 2025.
 year: 2025
 tags:
   - Keycaps
@@ -13,22 +13,21 @@ organizers at OpenSauce if we could machine keycaps to give away at the event.
 
 ![A render of the OpenSauce 2025 keycap: a burnt-orange top printed with the OpenSauce robot mark in white, on a dark brown base, against a grey backdrop.](opensauce-keycap-render.jpg)
 
-Upon approval, we purchased 6061 aluminum and used chamfer end mills to make
-Cherry style keycaps of our own design, using a single chamfer on all sides and
-removing the angled surface off the top of the keycap.
+Once approved, we bought 6061 aluminum and machined Cherry-style keycaps of our
+own design with chamfer end mills, cutting one chamfer on every side and removing
+the angled surface from the top of each cap.
 
 ![A plate of freshly milled aluminum keycaps still joined by thin tabs to the stock, clamped in a mill vise with the machine's red T-handle behind it: each cap chamfered on all four sides with its top face cut flat.](opensauce-keycaps-milling.jpg)
 
-Upon finishing and deburring the 100 keycaps we made, we took them to Dunham
-Metals in Orange, CA and let them do a type 1 anodizing with a brown dye sealing
-process. We received the keycaps and then switched to marking.
+After machining and deburring all 100 keycaps, we took them to Dunham Metals in
+Orange, CA, for Type 1 anodizing with a brown dye seal. We received them back and
+switched to marking.
 
 ![Two dozen finished keycaps standing in the cups of a grey molded-pulp egg carton, burnt orange with a white logo on every cap.](opensauce-keycaps-carton.jpg)
 
-We utilized a 60W fiber laser, and employed a white marking technique. We designed
-a jig for the laser with the FDM printer and printed them all, as well as laser
-engraved metal business cards to come with them. The final results were
-impeccably clean, and it was a very fun and interactive experience to share the
-passion we have for engineering in the form of gifts for STEM enthusiasts.
+We used a 60W fiber laser with a white marking technique. We printed a laser jig
+on the FDM printer and laser-engraved metal business cards to include with each
+cap. The caps came out immaculately clean, and handing them out was a fun,
+interactive way to share our love of engineering with STEM enthusiasts.
 
 ![A finished keycap resting in an open palm: anodized brown, with the OpenSauce cube and its lightning bolts marked in white.](opensauce-keycap-in-hand.jpg)
