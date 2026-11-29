@@ -1,6 +1,6 @@
 ---
 title: OpenSauce 2025 Keycaps
-summary: A hundred 6061 aluminum keycaps manufactured to give away at OpenSauce 2025.
+summary: A hundred 6061 aluminum keycaps that I manufactured to give away at OpenSauce 2025.
 year: 2025
 tags:
   - Keycaps
