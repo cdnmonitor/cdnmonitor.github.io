@@ -1,6 +1,6 @@
 ---
 title: Pixel Art Compatible Braille Display
-summary: Chaining refreshable braille cells into one 8 × 9 dot field, so a display can draw a shape and not only spell a word.
+summary: Chaining refreshable braille cells into a single 8 × 9 dot field lets a display draw a shape instead of only spelling out a word.
 year: 2023
 role: Research + design
 tags:
@@ -25,13 +25,9 @@ layout of a page, the outline of an object.
 
 ## What was built
 
-[Add: what you actually built: the board, the firmware, the shape-to-braille
-mapping, who did which part.]
-
-The part I keep coming back to is that the cells are already a grid. Twelve of
-them, set edge to edge, are eight dots across and nine dots down. Remove the
-last row and the field is eight by eight, square, and the right place for
-pixel art.
+The key insight is that the cells already form a grid. Twelve of them, set edge
+to edge, are eight dots across and nine dots down. Remove the last row and the
+field is eight by eight, square, and the right place for pixel art.
 
 | Cells | Field | What it holds |
 | --- | --- | --- |
@@ -39,7 +35,7 @@ pixel art.
 | 12 | 8 × 9 | four cells by three, chained |
 | 12 | 8 × 8 | the same, bottom row removed |
 
-So the same hardware can spell three letters to a row, or draw a heart, a plus
+So the same hardware can spell three letters in a row, or draw a heart, a plus
 sign, a star: one pin per pixel. Text and iconography stop being two devices.
 
 ![Four eight by eight braille grids, each drawing one icon in raised pins: a heart, a plus, a minus and a star.](/img/braille-icons.svg)
@@ -51,5 +47,5 @@ Two papers came out of the work:
 - Cheng, Alexander, Garofalo, Shankland, Smith, **Bishai**, Sun, Etezad. “The
   Roadmap to an Improved Braille Display Design.” Student Scholar Symposium,
   Chapman University, 2023.
-- **Bishai**, Sun, Parlette, Etezad. “AI Powered Web Shape to Braille for the
+- **Bishai**, Sun, Parlette, Etezad. “AI-Powered Web Shape to Braille for the
   Visually Impaired.” 38th Annual CSUN Assistive Technology Conference, Anaheim.
