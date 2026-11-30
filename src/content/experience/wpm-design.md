@@ -6,9 +6,10 @@ years: '2020 to present'
 order: 1
 ---
 
-wpm is an American company making luxury full-metal mechanical keyboards, all
-machined and assembled in the USA. Our flagship product, the type65, is made
-entirely of 6061 aluminum and rubber, with no adhesives.
+wpm is an American company making luxury full-metal mechanical keyboards, machined
+and assembled in the USA. Our flagship product, the type65, is made entirely of
+6061 aluminum and rubber, with no adhesives. The PCB and the gasket are the only
+parts not made in the USA.
 
 ![A 65% keyboard in a machined aluminum case: grey keys with a red escape and a blue enter, exposed hex fasteners along the plate, and a knurled encoder at the top right.](wpm-front.png)
 
@@ -67,8 +68,8 @@ material costs.
 
 ![The underside of the case: the wpm. wordmark between machined ribs, with four rubber feet.](wpm-back.png)
 
-## A local, American supply chain
+## A local supply chain
 
-Everything is made in the USA, and most of it in Southern California: metal from
-Burbank, anodizing in Orange, recycling in Downtown LA. We will continue expanding
-our manufacturing in Los Angeles.
+Apart from the PCB and the gasket, everything is made in the USA, and most of it
+in Southern California: metal from Burbank, anodizing in Orange, recycling in
+Downtown LA. We will continue expanding our manufacturing in Los Angeles.
