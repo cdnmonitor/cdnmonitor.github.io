@@ -1,0 +1,62 @@
+---
+/**
+ * Contact is the one standalone page with a shape of its own, so it gets a route
+ * instead of the generic `[...slug]` renderer: hero, the action (the address, set
+ * large), the facts a stranger needs before writing, the prose, then the same link
+ * list as the footer.
+ *
+ * Nothing here repeats copy or an address. The words come from
+ * `content/pages/contact.md` (title, heading, summary, facts, prose), the address
+ * from `site.email`, and the links from `socials`, so the page cannot drift from
+ * the footer or the metadata.
+ */
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getEntry, render } from 'astro:content';
+import { basePath } from '../lib/site';
+import { site, socials } from '../site.config';
+
+const page = await getEntry('pages', 'contact');
+if (!page) throw new Error('src/content/pages/contact.md is missing');
+
+const { Content } = await render(page);
+const { title, heading, summary, facts = [] } = page.data;
+const mailto = `mailto:${site.email}`;
+---
+
+<BaseLayout title={title} description={summary} path={basePath('/contact/')}>
+  <article class="article">
+    <header class="article-head">
+      <h1 class="page-title">{heading ?? title}</h1>
+      {summary && <p class="page-standfirst">{summary}</p>}
+    </header>
+
+    <p class="contact-cta">
+      <span class="label">Email</span>
+      <a href={mailto}>{site.email}</a>
+    </p>
+
+    {facts.length > 0 && (
+      <dl class="facts">
+        {facts.map((fact) => (
+          <>
+            <dt>{fact.label}</dt>
+            <dd>{fact.value}</dd>
+          </>
+        ))}
+      </dl>
+    )}
+
+    <div class="prose"><Content /></div>
+
+    <section class="contact-links" aria-labelledby="contact-links-heading">
+      <h2 class="label" id="contact-links-heading">Links</h2>
+      <ul>
+        {socials.map((link) => (
+          <li>
+            <a href={link.href} rel="noopener">{link.label}</a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  </article>
+</BaseLayout>

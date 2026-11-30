@@ -603,6 +603,79 @@ main { flex: 1 1 auto; }
 .article-link a { border-bottom: 1px solid var(--line); transition: border-color var(--dur) var(--ease); }
 .article-link a:hover { border-bottom-color: var(--fg); }
 
+/* ---------- Contact ----------
+   Three blocks, one hairline each: the address is the page's whole reason and is
+   set large; the facts answer what a stranger checks before writing; the links
+   repeat the footer's list at the end rather than leaving them only there. */
+.contact-cta { margin-top: 2.25rem; }
+
+.contact-cta .label {
+  display: block;
+  font-family: var(--meta);
+  font-size: var(--meta-size);
+  font-weight: var(--meta-weight);
+  letter-spacing: var(--meta-track);
+  color: var(--faint);
+}
+
+.contact-cta a {
+  display: inline-block;
+  margin-top: 0.4rem;
+  font-size: clamp(1.25rem, 1rem + 1.3vw, 1.75rem);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  overflow-wrap: anywhere;
+  border-bottom: 1px solid color-mix(in srgb, var(--fg) 30%, transparent);
+  transition: border-color var(--dur) var(--ease), background-color var(--dur) var(--ease);
+}
+.contact-cta a:hover {
+  border-bottom-color: var(--fg);
+  background: var(--accent-dim);
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: minmax(6.5rem, max-content) 1fr;
+  gap: 0.5rem 1.5rem;
+  margin-top: 2.25rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--line);
+  font-family: var(--meta);
+  font-size: var(--meta-size);
+  font-weight: var(--meta-weight);
+  letter-spacing: var(--meta-track);
+}
+.facts dt { color: var(--faint); }
+.facts dd { color: var(--fg); font-variant-numeric: tabular-nums; }
+
+.contact-links {
+  margin-top: clamp(2.5rem, 2rem + 2vw, 4rem);
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--line);
+  font-family: var(--meta);
+  font-size: var(--meta-size);
+  font-weight: var(--meta-weight);
+  letter-spacing: var(--meta-track);
+}
+.contact-links .label {
+  color: var(--faint);
+  font: inherit;
+  margin-bottom: 0.7rem;
+}
+.contact-links ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.4rem;
+  padding-left: 0;
+  list-style: none;
+}
+.contact-links a {
+  color: var(--muted);
+  border-bottom: 1px solid transparent;
+  transition: color var(--dur) var(--ease), border-color var(--dur) var(--ease);
+}
+.contact-links a:hover { color: var(--fg); border-bottom-color: var(--fg); }
+
 
 /* ---------- Pager ---------- */
 .pager {

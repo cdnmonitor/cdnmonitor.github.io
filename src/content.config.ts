@@ -41,6 +41,10 @@ const pages = defineCollection({
     heading: z.string().optional(),
     /** Meta description + the line under the heading. */
     summary: z.string().optional(),
+    /** Term/value pairs the page states plainly under the action (contact uses them). */
+    facts: z
+      .array(z.object({ label: z.string(), value: z.string() }))
+      .optional(),
     draft: z.boolean().default(false),
   }),
 });

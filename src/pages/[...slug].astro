@@ -5,12 +5,15 @@ import { basePath } from '../lib/site';
 
 /**
  * Standalone pages: every file in src/content/pages except `home`, which is
- * the home page's copy. pages/contact.md becomes /contact/.
+ * the home page's copy, and `contact`, which has its own route. Any other
+ * pages/<name>.md becomes /<name>/.
  */
 export async function getStaticPaths() {
   const pages = await getCollection('pages', ({ data }) => !data.draft);
   return pages
-    .filter((page) => page.id !== 'home')
+    /* `home` is the home page's copy and `contact` has its own route with a
+       different shape (src/pages/contact.astro), so neither is generated here. */
+    .filter((page) => page.id !== 'home' && page.id !== 'contact')
     .map((page) => ({ params: { slug: page.id }, props: { page } }));
 }
 

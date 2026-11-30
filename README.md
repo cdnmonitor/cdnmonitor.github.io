@@ -90,7 +90,9 @@ automatically — no markup needed.
 
 `src/content/pages/<slug>.md` → `/<slug>/`. `home.md` is the home page's copy
 (frontmatter `heading` is the display line; the body is the lede). Pages use
-`title`, optional `heading` and `summary`.
+`title`, optional `heading` and `summary`, and optional `facts` (label/value
+pairs). `contact.md` is the exception: its own route (`src/pages/contact.astro`)
+adds the email action and the footer's link list around the same markdown.
 
 ## Where to change things
 
