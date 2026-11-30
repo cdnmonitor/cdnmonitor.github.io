@@ -1,6 +1,7 @@
 ---
 title: Boston Dynamics Student Workshop
 summary: A Github project used to teach college students introductions to Object Orientation, Python, and using Boston Dynamics in a short period
+resumeSummary: 'Designed the Python control environment for Chapman''s Boston Dynamics SPOT workshop.'
 year: 2024
 role: Design + tooling
 tags:

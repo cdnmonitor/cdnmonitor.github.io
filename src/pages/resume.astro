@@ -1,0 +1,163 @@
+---
+/**
+ * The résumé — the printable view of this site, not a second CV to keep.
+ *
+ * Every fact on it is read from the place that already owns it: the roles and
+ * their claims from `content/experience/*.md`, the projects from
+ * `content/projects/*.md`, the summary from `content/pages/home.md`, and the
+ * identity from `site.config.ts`. Only the degree and the toolchain live in
+ * `data/resume.ts`, because the site has no collection for either.
+ *
+ * The print stylesheet is in global.css with the rest of the page's rules, so
+ * `scripts/resume-pdf.mjs` prints this route with the same CSS a reader gets
+ * from ⌘P. `/resume.pdf` is generated from this page, never hand-made.
+ */
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getEntry } from 'astro:content';
+import { getExperiences, experiencePath } from '../lib/experience';
+import { getProjects, projectPath } from '../lib/projects';
+import { basePath } from '../lib/site';
+import { site, socials } from '../site.config';
+import { education, toolbelt } from '../data/resume';
+
+const [home, experiences, projects] = await Promise.all([
+  getEntry('pages', 'home'),
+  getExperiences(),
+  getProjects(),
+]);
+if (!home) throw new Error('[pages] missing src/content/pages/home.md');
+
+/* The intro's first paragraph is the résumé's summary: it is the one sentence
+   on the site that says who he is, and a second version would be a second
+   claim to keep true. */
+const summary = (home.body ?? '').split(/\n\s*\n/)[0].trim().replace(/\n/g, ' ');
+
+/** `https://github.com/cdnmonitor` -> `github.com/cdnmonitor`, for print. */
+const printable = (href: string) =>
+  href.replace(/^https?:\/\//, '').replace(/^www\./, '').replace(/\/$/, '');
+
+/* Two lines on paper by design: the places to read the work, then the profiles.
+   The footer's own "Resume" link is dropped — this page is the résumé. */
+const profileLinks = socials.filter((link) => link.label.toLowerCase() !== 'resume');
+const linkGroups = [
+  [
+    { label: site.email, href: `mailto:${site.email}` },
+    { label: printable(site.url), href: site.url },
+    ...profileLinks
+      .filter((link) => link.label === 'wpm.design')
+      .map((link) => ({ label: printable(link.href), href: link.href })),
+  ],
+  profileLinks
+    .filter((link) => link.label !== 'wpm.design')
+    .map((link) => ({ label: printable(link.href), href: link.href })),
+];
+---
+
+<BaseLayout
+  title="Resume"
+  description={`${site.name} — experience, projects, tools and education, formatted for print.`}
+  path={basePath('/resume/')}
+>
+  <article class="resume">
+    <header class="resume-head">
+      <h1 class="resume-name">{site.name}</h1>
+      <p class="resume-role">{site.role} · {site.city}</p>
+
+      <div class="resume-contact">
+        {linkGroups.map((group) => (
+          <ul>
+            {group.map((link) => (
+              <li><a href={link.href}>{link.label}</a></li>
+            ))}
+          </ul>
+        ))}
+      </div>
+
+      {/* Screen only: a recruiter on a phone has no print dialog in reach, and
+          a download that is generated from this page cannot drift from it. */}
+      <p class="resume-actions">
+        <a href={basePath('/resume.pdf')} download>Download PDF</a>
+        <button type="button" onclick="window.print()">Print this page</button>
+      </p>
+    </header>
+
+    {summary && (
+      <section class="resume-section">
+        <h2 class="resume-label">Summary</h2>
+        <p class="resume-summary">{summary}</p>
+      </section>
+    )}
+
+    <section class="resume-section" aria-labelledby="resume-experience">
+      <h2 class="resume-label" id="resume-experience">Experience &amp; research</h2>
+
+      <div class="resume-entries">
+        {experiences.map((experience) => (
+          <div class="resume-entry">
+            <div class="resume-entry-head">
+              <h3 class="resume-entry-title">
+                <a href={experiencePath(experience)}>{experience.data.title}</a>
+              </h3>
+              <span class="resume-years">{experience.data.years}</span>
+            </div>
+            <p class="resume-entry-role">{experience.data.resumeRole ?? experience.data.role}</p>
+
+            {experience.data.resume?.length ? (
+              <ul class="resume-bullets">
+                {experience.data.resume.map((line) => <li>{line}</li>)}
+              </ul>
+            ) : (
+              <p class="resume-entry-summary">{experience.data.summary}</p>
+            )}
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section class="resume-section" aria-labelledby="resume-projects">
+      <h2 class="resume-label" id="resume-projects">Selected projects</h2>
+
+      {/* The three newest published projects. A CV line does not need the whole
+          register, and the braille display is already a claim under the lab. */}
+      <div class="resume-entries">
+        {projects.slice(0, 3).map((project) => (
+          <div class="resume-entry">
+            <div class="resume-entry-head">
+              <h3 class="resume-entry-title">
+                <a href={projectPath(project)}>{project.data.title}</a>
+              </h3>
+              <span class="resume-years">{project.data.year}</span>
+            </div>
+            <p class="resume-entry-summary">{project.data.resumeSummary ?? project.data.summary}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section class="resume-section" aria-labelledby="resume-tools">
+      <h2 class="resume-label" id="resume-tools">Tools</h2>
+      <dl class="resume-toolbelt">
+        {toolbelt.map((group) => (
+          <>
+            <dt>{group.label}</dt>
+            <dd>{group.items.join(', ')}</dd>
+          </>
+        ))}
+      </dl>
+    </section>
+
+    <section class="resume-section" aria-labelledby="resume-education">
+      <h2 class="resume-label" id="resume-education">Education</h2>
+      {education.map((entry) => (
+        <div class="resume-entry">
+          <div class="resume-entry-head">
+            <h3 class="resume-entry-title">
+              {entry.school} <span class="resume-degree">{entry.degree}</span>
+            </h3>
+            <span class="resume-years">{entry.years}</span>
+          </div>
+        </div>
+      ))}
+    </section>
+  </article>
+</BaseLayout>

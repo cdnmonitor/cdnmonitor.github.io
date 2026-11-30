@@ -1,6 +1,7 @@
 ---
 title: Pixel Art Compatible Braille Display
 summary: Chaining refreshable braille cells into a single 8 × 9 dot field lets a display draw a shape instead of only spelling out a word.
+resumeSummary: 'A braille display that draws icons and shapes, not just text: twelve cells driven as one 8 × 8 field.'
 year: 2023
 role: Research + design
 tags:

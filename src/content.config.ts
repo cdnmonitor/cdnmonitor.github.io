@@ -22,6 +22,12 @@ const projects = defineCollection({
     order: z.number().optional(),
     /** Hidden from the register and the build when true. */
     draft: z.boolean().default(false),
+    /**
+     * The one line `/resume/` prints for this project. The register's `summary`
+     * is written for a browsing reader; a CV line is not. Optional — without it
+     * the résumé falls back to `summary`.
+     */
+    resumeSummary: z.string().optional(),
     /** External link shown at the foot of the case study. */
     link: z.string().url().optional(),
     /** What that link says. Defaults to "Visit". */
@@ -62,6 +68,18 @@ const experience = defineCollection({
     summary: z.string(),
     /** The role, in the meta voice: "Founder · engineer". */
     role: z.string(),
+    /**
+     * The role as the résumé prints it, when the register's voice is too long
+     * for a CV line — "Research Assistant" instead of
+     * "Research assistant · Chapman University".
+     */
+    resumeRole: z.string().optional(),
+    /**
+     * What this role amounts to in one line each, for `/resume/`. The article
+     * body is prose and photos; a CV needs the claims. Written here so the
+     * résumé has no second copy of the career to drift from.
+     */
+    resume: z.array(z.string()).optional(),
     /** Years as printed on the right of the register row: "2020 —". */
     years: z.string(),
     /** The one place a reader can still find the company, if anywhere. */

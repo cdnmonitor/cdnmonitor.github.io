@@ -8,7 +8,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "check": "astro check",
-    "favicon": "node scripts/favicon.mjs"
+    "favicon": "node scripts/favicon.mjs",
+    "resume": "node scripts/resume-pdf.mjs"
   },
   "dependencies": {
     "astro": "^5.18.2"

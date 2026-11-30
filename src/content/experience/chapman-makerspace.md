@@ -4,6 +4,10 @@ summary: Managed and maintained FDM, SLA, SLS, and CNC machines while mentoring 
 role: Makerspace Technician
 years: 'Jan 2024 to June 2024'
 order: 2
+resume:
+  - 'Tuned and maintained the 50 Prusa MK3S+ printers issued to ENGR 300 students, plus nine campus printers and a Prusa XL.'
+  - 'Kept FDM, SLA, SLS and CNC equipment running, and remade the printer faceplates with each machine''s name.'
+  - 'Mentored student builds for ENGR 300 and the Make-A-Thon, including the Makerspace Arcade cabinet.'
 ---
 
 I was offered a temporary job at Chapman University working under the Makerspace

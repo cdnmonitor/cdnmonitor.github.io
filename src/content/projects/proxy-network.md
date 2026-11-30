@@ -1,6 +1,7 @@
 ---
 title: Cellular Proxy Network
 summary: A proxy network that uses cellular networks to pull clean IPs, costs less than 200 dollars, and has high profit potential
+resumeSummary: 'A proxy network on self-owned cellular modems: clean IPs, region changes on demand, under $200 to build.'
 year: 2026
 role: Design + engineering
 tags:

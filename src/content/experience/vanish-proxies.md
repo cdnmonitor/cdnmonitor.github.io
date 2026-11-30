@@ -4,6 +4,9 @@ summary: Started a proxy company that supplied residential proxies, datacenter p
 role: Founder
 years: '2020 to 2022'
 order: 4
+resume:
+  - 'Launched and ran a proxy business selling residential, datacenter and private-subnet IPs to 1,400 customers.'
+  - 'Ran a CenturyLink (Lumen) colocation cabinet in Ashburn for ~1 ms to Shopify, and wrote the storefront and backend.'
 link: 'https://x.com/VanishTech'
 linkLabel: '@VanishTech'
 ---

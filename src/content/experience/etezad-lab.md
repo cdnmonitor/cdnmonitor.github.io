@@ -2,8 +2,12 @@
 title: Etezad Research Lab
 summary: Developed a braille display that does pixel art and received two publications for the design of it.
 role: Research assistant · Chapman University
+resumeRole: Research Assistant
 years: '2023'
 order: 3
+resume:
+  - 'Designed a pixel-art braille display: twelve chained cells driven as one 8 × 8 field, so a display can draw icons as well as spell text.'
+  - 'Co-authored two papers on the design, at the Chapman Student Scholar Symposium and the 38th CSUN Assistive Technology Conference.'
 ---
 
 Dr. Etezad has dedicated her research to designing and researching how to make
