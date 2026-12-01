@@ -12,24 +12,30 @@ linkLabel: chonghing.com
 ---
 
 Chong Hing Jewelers opened in Los Angeles in 1970 and has grown into four
-boutiques across California, carrying watch and jewelry houses that decide how
-their products are shown: Patek Philippe, Panerai, Omega, Jaeger-LeCoultre,
-Chanel, Grand Seiko. When I worked there, I was the engineer on the online side
-of that business.
+California boutiques, carrying watch and jewelry houses that decide how their
+products are shown: Patek Philippe, Panerai, Omega, Jaeger-LeCoultre, Chanel,
+Grand Seiko. The site had gone unmaintained and could not accept card payments.
+I owned the frontend, wrote the inventory scrapers, and followed the display
+rules the larger brands set.
 
-## The store
+![The CH Jewelers storefront inside a mall: gold fluted cladding, a lit CH Jewelers sign over the glass entrance, and watch displays lit behind the windows with Omega and Longines branding visible.](chong-hing-storefront.jpg)
 
-The website is the storefront for the same inventory the boutiques sell from, so
-it has to carry the catalogue, the pricing and the presentation the brands
-require, and it has to agree with the counter. I worked on the frontend of that
-site and on the inventory system behind it: the part that tells the storefront
-what exists, in which boutique, and at what price.
+## Frontend, inventory, and marketing
 
-Luxury retail does not let a developer decide how a product is displayed. Each
-house has rules about imagery, copy, naming and presentation, and those rules
-arrive as requests to the person who can change the page. I took those
-requirements for Patek Philippe, Panerai and Gucci, and implemented them in the
-templates and the product pages.
+The website sells the same inventory as the boutiques, so its catalogue, pricing
+and presentation must match the counter and each brand's requirements. I built
+the site on Shopify for easy management, with a custom theme matching the
+company's branding. Chong Hing carries a large inventory of watches from many
+brands, so I wrote scrapers that pulled each product's details from the
+inventory lists we were given.
+
+Every week the team gave me and the other software engineer marketing updates,
+new task priorities, and product photos to add. Each brand supplies promo
+graphics for specific pages and dates. Some brands said outright that if a
+graphic or advertisement missed its window, we could not sell watches. I
+sometimes worked overnight to meet every brand's requirements.
+
+![A Jaeger-LeCoultre display wall inside the boutique: a watch on a stand against the backlit brand panel, watch trays laid out in the glass case in front, and a Patek Philippe cabinet to the left.](chong-hing-jaeger-lecoultre.jpg)
 
 ## What it taught me
 
