@@ -748,6 +748,21 @@ main { flex: 1 1 auto; }
   background: var(--accent-dim);
 }
 
+/* The résumé's print source: the PDF the actions print, parked on the page and
+   invisible. Not display:none — a browser prints a PDF viewer it is actually
+   rendering, and a frame that is hidden or off-canvas can print blank. */
+.resume-pdf {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  width: 8.5in;
+  height: 11in;
+  border: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
 .resume-section {
   margin-top: clamp(2rem, 1.6rem + 1.5vw, 2.75rem);
 }
@@ -1061,7 +1076,8 @@ main { flex: 1 1 auto; }
   .section-head,
   .article-link,
   .back-link,
-  .resume-actions { display: none; }
+  .resume-actions,
+  .resume-pdf { display: none; }
 
   .shell { max-width: none; padding: 0; }
   .article { max-width: none; padding: 0; margin: 0; }

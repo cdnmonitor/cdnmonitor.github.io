@@ -74,11 +74,25 @@ const linkGroups = [
       </div>
 
       {/* Screen only: a recruiter on a phone has no print dialog in reach, and
-          a download that is generated from this page cannot drift from it. */}
+          a download that is generated from this page cannot drift from it.
+          "Print" prints the PDF rather than this page: the PDF's pagination is
+          fixed at build time, so the sheet that comes out matches the download
+          instead of breaking wherever the browser's own print dialog decides. */}
       <p class="resume-actions">
         <a href={basePath('/resume.pdf')} download>Download PDF</a>
-        <button type="button" onclick="window.print()">Print this page</button>
+        <button type="button" data-print-pdf>Print this page</button>
       </p>
+
+      {/* Kept in the document, invisible: the button prints this frame's PDF
+          viewer window. A PDF the browser has to fetch on click would print
+          before it finished loading. */}
+      <iframe
+        class="resume-pdf"
+        src={basePath('/resume.pdf')}
+        title="Resume PDF"
+        aria-hidden="true"
+        tabindex="-1"
+      ></iframe>
     </header>
 
     {summary && (
@@ -161,3 +175,23 @@ const linkGroups = [
     </section>
   </article>
 </BaseLayout>
+
+<script>
+  /* The résumé's print output is the PDF, so the button prints that document
+     instead of this page. Browsers print an embedded PDF through its own viewer
+     (Firefox from 87 on), so the call goes to the frame's window; where that is
+     blocked, the PDF opens in a tab and the reader prints it there. */
+  const button = document.querySelector<HTMLButtonElement>('[data-print-pdf]');
+  const frame = document.querySelector<HTMLIFrameElement>('.resume-pdf');
+
+  button?.addEventListener('click', () => {
+    try {
+      const win = frame?.contentWindow;
+      if (!win) throw new Error('resume: no pdf frame');
+      win.focus();
+      win.print();
+    } catch {
+      if (frame) window.open(frame.src, '_blank', 'noopener');
+    }
+  });
+</script>
