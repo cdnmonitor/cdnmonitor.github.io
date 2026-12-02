@@ -12,12 +12,13 @@ order: 2
 ---
 
 Dr. Etezad's lab at Chapman works on making refreshable braille displays cheap
-enough to be ordinary. I worked on the display itself, on what its cells can
-show when they are treated as one field instead of one character at a time.
+enough to be ordinary. I worked on laying out pixel displays, specifically on what
+its cells can show when they are treated as one field instead of one character at
+a time.
 
 ## The problem
 
-A refreshable braille display is a row of cells. Each cell is six pins in two
+A refreshable braille display is a row of cells. Each cell has six pins in two
 columns of three, and each cell shows one character. That is the right shape for
 text and the wrong shape for almost everything else: a graph, a diagram, the
 layout of a page, the outline of an object.

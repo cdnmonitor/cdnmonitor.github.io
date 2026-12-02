@@ -11,13 +11,7 @@ tags:
 order: 4
 ---
 
-My prior [proxy company](/experience/vanish-proxies/) shut down in 2022 as a
-response to shrinking demand in relevant scraping and botting markets. The data
-center colocations and subnet leases were not justifiable, especially while I was
-completing my BS in Computer Science. Although the business ended, the proxies and
-identities have never been larger.
-
-AI agents began to emerge in late 2024, and often involve businesses or
+As AI agents began to emerge in late 2024, and often involve businesses or
 individuals setting up computers, connecting an inference engine to a harness
 such as Hermes Agent, Claude Code, or pi, and allowing a model to make both novel
 and advanced decisions on computers, such as emailing, booking reservations,
@@ -41,16 +35,15 @@ requirements:
 
 ## Deciding on hardware infrastructure
 
-As stated earlier, any device such as TVs, phones, and printers can operate as a
-proxy. Each device already has its own network card, so it can carry only one IP
-address. Paying hundreds of dollars per device just to run a proxy wouldn't make
-sense. Specialized networking devices, however, hold multiple network cards —
-though they cost hundreds to thousands of dollars each. Ultimately, the price per
-proxy is what influenced my decision.
+any device such as TVs, phones, and printers can operate as a proxy as: device
+already has its own network card, so it can carry only one IP address. Paying
+hundreds of dollars per device just to run a proxy wouldn't make sense.
+Specialized networking devices, however, hold multiple network cards — though
+they cost hundreds to thousands of dollars each. Ultimately, the price per proxy
+is what influenced my decision.
 
-After extensive research, I found Marvell travel hotspots that use 4G LTE to
-create a Wi-Fi network. I bought them for $35 per proxy, the cheapest option
-available.
+After extensive research, I found Marvell travel hotspots for $35 per proxy that
+use 4G LTE to create a Wi-Fi network.
 
 ## Cellular networks and relocation
 

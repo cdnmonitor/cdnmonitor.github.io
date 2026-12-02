@@ -13,41 +13,31 @@ link: https://github.com/ChapmanDCILab/SPOT-Workshop
 linkLabel: ChapmanDCILab/SPOT-Workshop
 ---
 
-While I was at the Chapman Makerspace we had a Boston Dynamics SPOT. What we did
-not have was anywhere for a student to write against it, so I designed the
-control environment, and the people teaching with it turned that into a workshop.
+I designed the control environment for the Boston Dynamics SPOT, to allow students
+to write against it. The project was then used by student employees to teach how
+to program the dog as a workshop.
 
-## The situation
+## What was missing
 
-A robot with no control surface is a demo, not a tool. Anyone wanting to teach
-with SPOT first had to get through its SDK: leases, missions, choreography
-clients, emergency stops. That is a week of setup before the first metre of
-movement, and none of it is about robotics.
+When I started working as faculty, I noticed the only way students would experience
+the robot was from using the controller that it came with, and with no software
+involvement. In the past some teachers have taught courses on how to use it, but
+they were not taught often. I set out to make a workshop that teaches a little bit
+of Python, some computer science principles, and some robotics in a one hour
+workshop.
 
-## What I designed
+## Object Orientation and Python
 
-Two files. `spot_helper.py` holds a `SpotHelper` class that wraps the movement
-calls (stow and unstow, sit, stand, tilt, rotate the body, move forward), so
-nobody has to hold the SDK in their head to make the robot do something. The
-student file, `code_here.py`, is where the writing happens, and the first thing
-someone runs works:
-
-```bash
-python3 -m pip install bosdyn-client==4.0
-python3 -m pip install bosdyn-mission==4.0
-python3 -m pip install bosdyn-choreography-client==4.0
-python3 code_here.py
-```
-
-The part I'd keep in any teaching environment is the stop. `code_here.py`
-listens for the enter key; that calls `request_stop()`, which flips
-`stop_requested` from false to true, and every movement function checks it before
-acting, so nothing queued behind the stop runs. A student who panics stops the
-robot on the first press instead of watching it finish the motion they regretted.
-
-The environment is versioned against the SDK rather than the calendar: 1.0 on
-SPOT SDK 3.3.2, 1.1 on 4.0, 1.1.2 adding arm support (stow, unstow and
-movement).
+The project was designed to showcase Object orientation, as well as intuition
+about programming with Python. I created a Python file called `spot_helper.py`
+which showcases classes and functions. In a standard workshop lesson, the
+instructor would tell the students to clone the repo, install the dependencies,
+and look at each function. The instructor would help the students read the
+function and see how to use the function with their own parameters. The file also
+contains comments in the form of notes, and code that can be uncommented to be
+worked on by the students. In the main file `code_here.py` students were told to
+read and transfer the commands they would like their SPOT robot to complete as
+well as observe when code isn't put in the correct order.
 
 ## What it became
 
@@ -56,14 +46,3 @@ Design Create Innovate Makerspace workshop at Chapman's Fowler School of
 Engineering. The code lives in the open under
 [ChapmanDCILab](https://github.com/ChapmanDCILab), with Kalin Richardson
 contributing alongside me.
-
-[Add: what the workshop became: how many students, how many terms, what they
-built with it.]
-
-## What it cost
-
-[Add: what the environment cost to design and keep alive: the SDK upgrade from
-3.3.2 to 4.0, the arm work, what you would restructure now.]
-
-The honest version of a teaching tool: the environment has to be simpler than the
-subject, or students learn the environment instead of the robot.

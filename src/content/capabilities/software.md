@@ -8,10 +8,9 @@ order: 1
 
 Competent code is a requirement for any business processing money. I co-developed
 [Vanish Proxies](/experience/vanish-proxies/) in 2020, and designed a proxy network
-that has clean IPs. I have developed the wpm website, the desktop app for
-peripheral products, and the firmware for the type65. I developed code used in
-workshops to help students control a
-[Boston Dynamics robot](/projects/spot-workshop/) as well.
+that has clean IPs. I developed the wpm website, the desktop app for peripheral
+products, and the firmware for the type65. I developed code used in workshops to
+help students control a [Boston Dynamics robot](/projects/spot-workshop/) as well.
 
 To fund wpm, I developed tools that made money from detection tools to automation
 tools.
