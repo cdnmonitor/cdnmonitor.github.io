@@ -7,7 +7,7 @@ order: 1
 resume:
   - 'Design and machine the type65, a 65% mechanical keyboard in 6061 aluminum and rubber with no adhesives.'
   - 'Run the workshop end to end: 3-axis CNC, a 60W fiber laser, FDM and SLA printing, and local anodizing and finishing.'
-  - 'Write the firmware, the desktop configurator and the store, and handle pricing, orders and support.'
+  - 'Write the firmware, the desktop configurator and the store.'
 ---
 
 wpm is an American company making luxury full-metal mechanical keyboards, machined

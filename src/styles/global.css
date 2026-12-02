@@ -1107,12 +1107,12 @@ main { flex: 1 1 auto; }
   .resume-contact { gap: 1pt 8pt; font-size: 8.75pt; }
   .resume-contact a { color: #000; }
 
-  .resume-section { margin-top: 7pt; }
+  .resume-section { margin-top: 5pt; }
   .resume-label { margin-bottom: 2pt; color: #000; font-size: 9.5pt; break-after: avoid; }
   .resume-label::after { background: #c9c9c9; }
 
   .resume-entry { break-inside: avoid; }
-  .resume-entry + .resume-entry { margin-top: 4pt; }
+  .resume-entry + .resume-entry { margin-top: 2.5pt; }
   .resume-entry-title { font-size: 10.5pt; }
   .resume-degree { color: #333; }
   .resume-years { color: #555; font-size: 8.75pt; }
@@ -1122,7 +1122,7 @@ main { flex: 1 1 auto; }
   .resume-summary { font-size: 9.5pt; line-height: 1.3; }
 
   .resume-bullets { margin-top: 1pt; font-size: 9.25pt; line-height: 1.3; }
-  .resume-bullets li + li { margin-top: 0.5pt; }
+  .resume-bullets li + li { margin-top: 0.2pt; }
 
   .resume-toolbelt { grid-template-columns: 92pt minmax(0, 1fr); gap: 2pt 8pt; font-size: 9.5pt; line-height: 1.35; }
   .resume-toolbelt dt { color: #555; font-size: 8.75pt; }

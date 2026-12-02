@@ -5,9 +5,10 @@ role: Makerspace Technician
 years: 'Jan 2024 to June 2024'
 order: 2
 resume:
-  - 'Tuned and maintained the 50 Prusa MK3S+ printers issued to ENGR 300 students, plus nine campus printers and a Prusa XL.'
+  - 'Tuned and maintained the 50 Prusa MK3S+ printers issued to ENGR 300 students.'
   - 'Kept FDM, SLA, SLS and CNC equipment running, and remade the printer faceplates with each machine''s name.'
-  - 'Mentored student builds for ENGR 300 and the Make-A-Thon, including the Makerspace Arcade cabinet.'
+  - 'Oversaw the makerspace equipment maintenance lists, making sure every scheduled item was completed.'
+  - 'Mentored all 30 ENGR 300 students through their builds, and the Make-A-Thon teams behind the Makerspace Arcade cabinet.'
 ---
 
 I was offered a temporary job at Chapman University working under the Makerspace
