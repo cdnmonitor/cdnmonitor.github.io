@@ -1,9 +1,9 @@
 name: Deploy to GitHub Pages
 
 # The site is static (output: 'static'), so Pages serves the build output
-# directly and no server runtime is involved. The base is derived from the repo
-# name, which is what a project site is mounted under, so the same workflow
-# works for any repo name and nothing hardcodes /markdown-portfolio in source.
+# directly and no server runtime is involved. It is published at
+# https://michael.wpm.design, a custom domain on the cdnmonitor.github.io user
+# site, so the base is always '/' and nothing hardcodes a repo name.
 
 on:
   push:
@@ -39,13 +39,13 @@ jobs:
       - name: Type-check
         run: pnpm run check
 
-      # A user site (<owner>.github.io) is served from the domain root; every
-      # other repo name is a project site served from /<repo>/. Same build, one
-      # switch — nothing in src/ knows which case it is.
+      # The site publishes at michael.wpm.design, a custom domain on the Pages
+      # user site: it is always mounted at the domain root, and the canonical
+      # URLs name that origin. Nothing in src/ knows either value.
       - name: Build
         env:
-          SITE_BASE: ${{ endsWith(github.event.repository.name, '.github.io') && '/' || format('/{0}', github.event.repository.name) }}
-          SITE_URL: https://${{ github.repository_owner }}.github.io
+          SITE_BASE: /
+          SITE_URL: https://michael.wpm.design
         run: pnpm run build
 
       - uses: actions/configure-pages@v5

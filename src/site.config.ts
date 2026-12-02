@@ -17,7 +17,7 @@ export const site = {
   /** The footer's chrome: the place plus the timezone a reader may be writing across. */
   location: `${city} · PST`,
   /** Absolute origin, used for canonical URLs and Open Graph tags. */
-  url: 'https://cdnmonitor.github.io/',
+  url: 'https://michael.wpm.design/',
   email: 'michael@wpm.design',
 } as const;
 
