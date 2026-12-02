@@ -12,8 +12,7 @@ resume:
 
 wpm is an American company making luxury full-metal mechanical keyboards, machined
 and assembled in the USA. Our flagship product, the type65, is made entirely of
-6061 aluminum and rubber, with no adhesives. The PCB and the gasket are the only
-parts not made in the USA.
+6061 aluminum and rubber, and is machined and assembled in California.
 
 ![A 65% keyboard in a machined aluminum case: grey keys with a red escape and a blue enter, exposed hex fasteners along the plate, and a knurled encoder at the top right.](wpm-front.png)
 
@@ -49,10 +48,10 @@ ourselves.
 
 ## How we funded the workshop
 
-When we switched to in-house manufacturing, we started with something we could
-produce cheaply: clothing. We screen-printed and embroidered shirts and hoodies for
-a handful of companies to pay for the CNC machine, and spent months learning to run
-it efficiently.
+When we switched to in-house manufacturing, we started with clothing as it was
+something we could produce cheaply. We screen-printed and embroidered shirts and
+hoodies for a handful of companies to pay for the CNC machine, and spent months
+learning to run it efficiently.
 
 We operate out of my parents’ place. Much of what we have made has gone into that
 property instead of out of it, and the whole business sits inside it. We are

@@ -18,13 +18,13 @@ and sublimation machines.
 
 ## Mentoring
 
-A large part of my job was helping students design and engineer their own projects
-from ENGR 300, the Chapman Make-A-Thon, and other mixed engineering classes.
-Students would come daily with projects such as a toy vending machine or a
-LEGO-compatible rollercoaster track, and it was my goal to outline what had to be
-done and help them accomplish it. Some of the time it would be
-electrical-specific, software-specific, or manufacturing-specific, and my role was
-to make sure the best approach was provided.
+Most of my responsibility involved helping students design and engineer their
+own projects from ENGR 300, the Chapman Make-A-Thon, and other mixed engineering
+classes. Students would come daily with projects such as a toy vending machine
+or a LEGO-compatible rollercoaster track, and it was my goal to outline what had
+to be done and help them accomplish it. Some of the time it would be
+electrical-specific, software-specific, or manufacturing-specific, and my role
+was to make sure the best approach was provided.
 
 ![A black student built cabinet labelled DCI LAB MYSTERY BOX on a workbench in the makerspace.](makerspace-mystery-box.jpg)
 
