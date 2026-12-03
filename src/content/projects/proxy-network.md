@@ -35,7 +35,7 @@ requirements:
 
 ## Deciding on hardware infrastructure
 
-any device such as TVs, phones, and printers can operate as a proxy as: device
+Any device such as TVs, phones, and printers can operate as a proxy: the device
 already has its own network card, so it can carry only one IP address. Paying
 hundreds of dollars per device just to run a proxy wouldn't make sense.
 Specialized networking devices, however, hold multiple network cards — though
