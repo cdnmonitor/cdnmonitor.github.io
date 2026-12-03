@@ -38,8 +38,8 @@ requirements:
 Any device such as TVs, phones, and printers can operate as a proxy: the device
 already has its own network card, so it can carry only one IP address. Paying
 hundreds of dollars per device just to run a proxy wouldn't make sense.
-Specialized networking devices, however, hold multiple network cards — though
-they cost hundreds to thousands of dollars each. Ultimately, the price per proxy
+Specialized networking devices hold multiple network cards, but they cost
+hundreds to thousands of dollars each. Ultimately, the price per proxy
 is what influenced my decision.
 
 After extensive research, I found Marvell travel hotspots for $35 per proxy that
@@ -50,8 +50,8 @@ use 4G LTE to create a Wi-Fi network.
 Cellular networks are an excellent way to set up internet access quickly. With
 traditional IP networking, ISPs allocate only /24 subnets and charge for each
 additional IP. Those subnets can also be misused and need replacement, or the
-location itself may have to change — both expensive outcomes. Cellular networks,
-by contrast, pull IP addresses from the nearest tower. Because I
+location itself may have to change. Both outcomes are expensive. Cellular
+networks, by contrast, pull IP addresses from the nearest tower. Because I
 reverse-engineered the USB hotspot's admin panel, commands like rotating the IP
 are trivial to send. Finally, because the modems are tiny and easy to move and
 store, I can reach more regions by placing them in different locations, and the
